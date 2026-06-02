@@ -1,4 +1,5 @@
-package PACKAGE_NAME;
-
-public class Navegador {
+public interface Navegador {
+    void exibirPagina(String url);
+    void novaAba();
+    void atualizarPagina();
 }
